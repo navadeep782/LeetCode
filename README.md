@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/navadeep782/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/navadeep782/LeetCode/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/navadeep782/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0074-search-a-2d-matrix](https://github.com/navadeep782/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/navadeep782/LeetCode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/navadeep782/LeetCode/tree/master/0169-majority-element) |
 | [0875-koko-eating-bananas](https://github.com/navadeep782/LeetCode/tree/master/0875-koko-eating-bananas) |
@@ -98,10 +99,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/navadeep782/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0074-search-a-2d-matrix](https://github.com/navadeep782/LeetCode/tree/master/0074-search-a-2d-matrix) |
 ## Binary Search
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/navadeep782/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/navadeep782/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/navadeep782/LeetCode/tree/master/0162-find-peak-element) |
 | [0875-koko-eating-bananas](https://github.com/navadeep782/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/navadeep782/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
